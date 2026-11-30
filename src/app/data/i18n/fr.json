@@ -24,7 +24,7 @@
     "role": "Étudiant en Génie Informatique • Logiciel, Automatisation & Données",
     "subtitle": "Étudiant à la PUCPR (Brésil) et actuellement en échange à l'Université de Technologie de Troyes (France). Je conçois des logiciels, des automatisations RPA, des pipelines ETL et des systèmes embarqués.",
     "locationTag": "Brésilien • En échange à Troyes, France",
-    "degreeTag": "Génie Informatique • MS AI-102",
+    "degreeTag": "Génie Informatique • PUCPR / UTT",
     "ctaPdf": "Consulter le CV (PDF)",
     "ctaContact": "Me contacter",
     "photoAlt": "Portrait professionnel de Ricardo Baena da Costa"
@@ -141,7 +141,7 @@
     ]
   },
   "education": {
-    "eyebrow": "Formation & Certifications",
+    "eyebrow": "Formation",
     "title": "Parcours académique international et perfectionnement continu",
     "subtitle": "Formation technique bilingue, cursus d'ingénierie informatique et échange universitaire en France.",
     "currentBadge": "En cours",
@@ -185,13 +185,7 @@
         ]
       }
     ],
-    "certifications": [
-      {
-        "code": "MS AI-102",
-        "name": "Designing and Implementing a Microsoft Azure AI Solution",
-        "issuer": "Microsoft"
-      }
-    ],
+    "certifications": [],
     "spokenLanguages": [
       {
         "name": "Portugais",

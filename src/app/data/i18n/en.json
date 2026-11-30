@@ -24,7 +24,7 @@
     "role": "Computer Engineering Student • Software, Automation & Data",
     "subtitle": "Undergraduate at PUCPR (Brazil) and exchange student at Université de Technologie de Troyes (France). I build software applications, process automations, ETL data pipelines, and embedded systems.",
     "locationTag": "Brazilian • Exchange in Troyes, France",
-    "degreeTag": "B.Sc. Computer Engineering • MS AI-102",
+    "degreeTag": "B.Sc. Computer Engineering • PUCPR / UTT",
     "ctaPdf": "View Resume (PDF)",
     "ctaContact": "Get in touch",
     "photoAlt": "Professional portrait of Ricardo Baena da Costa"
@@ -141,7 +141,7 @@
     ]
   },
   "education": {
-    "eyebrow": "Education & Certifications",
+    "eyebrow": "Education",
     "title": "International engineering background and continuous growth",
     "subtitle": "Bilingual technical education, Computer Engineering degree, and academic exchange in France.",
     "currentBadge": "In Progress",
@@ -185,13 +185,7 @@
         ]
       }
     ],
-    "certifications": [
-      {
-        "code": "MS AI-102",
-        "name": "Designing and Implementing a Microsoft Azure AI Solution",
-        "issuer": "Microsoft"
-      }
-    ],
+    "certifications": [],
     "spokenLanguages": [
       {
         "name": "Portuguese",

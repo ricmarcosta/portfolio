@@ -34,18 +34,20 @@
       </div>
 
       <aside class="edu-sidebar">
-        <div class="side-card surface-card">
-          <h3 class="side-title">{{ i18n.content().education.certificationsTitle }}</h3>
-          @for (cert of i18n.content().education.certifications; track cert.code) {
-            <div class="cert-item">
-              <span class="cert-badge mono">{{ cert.code }}</span>
-              <div>
-                <p class="cert-name">{{ cert.name }}</p>
-                <p class="cert-issuer">{{ cert.issuer }}</p>
+        @if (i18n.content().education.certifications.length > 0) {
+          <div class="side-card surface-card">
+            <h3 class="side-title">{{ i18n.content().education.certificationsTitle }}</h3>
+            @for (cert of i18n.content().education.certifications; track cert.code) {
+              <div class="cert-item">
+                <span class="cert-badge mono">{{ cert.code }}</span>
+                <div>
+                  <p class="cert-name">{{ cert.name }}</p>
+                  <p class="cert-issuer">{{ cert.issuer }}</p>
+                </div>
               </div>
-            </div>
-          }
-        </div>
+            }
+          </div>
+        }
 
         <div class="side-card surface-card">
           <h3 class="side-title">{{ i18n.content().education.languagesTitle }}</h3>

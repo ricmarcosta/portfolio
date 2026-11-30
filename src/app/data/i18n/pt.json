@@ -24,7 +24,7 @@
     "role": "Estudante de Engenharia de Computação • Software, Automação & Dados",
     "subtitle": "Graduando na PUCPR (Brasil) em intercâmbio na Université de Technologie de Troyes (França). Construo software, automações de processos, pipelines de dados e soluções com sistemas embarcados.",
     "locationTag": "Brasil • Intercâmbio em Troyes, França",
-    "degreeTag": "Engenharia de Computação • MS AI-102",
+    "degreeTag": "Engenharia de Computação • PUCPR / UTT",
     "ctaPdf": "Visualizar Currículo (PDF)",
     "ctaContact": "Entrar em contato",
     "photoAlt": "Retrato profissional de Ricardo Baena da Costa"
@@ -141,7 +141,7 @@
     ]
   },
   "education": {
-    "eyebrow": "Formação & Certificações",
+    "eyebrow": "Formação Acadêmica",
     "title": "Base acadêmica internacional e aprendizado contínuo",
     "subtitle": "Formação técnica bilíngue, graduação em Engenharia de Computação e intercâmbio na França.",
     "currentBadge": "Em andamento",
@@ -185,13 +185,7 @@
         ]
       }
     ],
-    "certifications": [
-      {
-        "code": "MS AI-102",
-        "name": "Designing and Implementing a Microsoft Azure AI Solution",
-        "issuer": "Microsoft"
-      }
-    ],
+    "certifications": [],
     "spokenLanguages": [
       {
         "name": "Português",
