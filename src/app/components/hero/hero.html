@@ -1,0 +1,69 @@
+<section id="top" class="hero">
+  <div class="hero-backdrop" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>{{ i18n.content().hero.badge }}</span>
+      </div>
+
+      <p class="greeting mono">{{ i18n.content().hero.greeting }}</p>
+      <h1 class="hero-name">{{ profile.fullName }}</h1>
+      <p class="hero-role">{{ i18n.content().hero.role }}</p>
+      <p class="hero-subtitle">{{ i18n.content().hero.subtitle }}</p>
+
+      <div class="meta-chips">
+        <span class="meta-chip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          {{ i18n.content().hero.locationTag }}
+        </span>
+        <span class="meta-chip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+          </svg>
+          {{ i18n.content().hero.degreeTag }}
+        </span>
+      </div>
+
+      <div class="hero-actions no-print">
+        <button type="button" class="btn btn-primary" (click)="i18n.openCurrentCvPdf()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <path d="M12 18v-6"></path>
+            <path d="m9 15 3 3 3-3"></path>
+          </svg>
+          <span>{{ i18n.content().hero.ctaPdf }}</span>
+          <span class="cta-lang mono">{{ i18n.currentLang().toUpperCase() }}</span>
+        </button>
+
+        <a href="#contact" class="btn btn-secondary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+          <span>{{ i18n.content().hero.ctaContact }}</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="portrait-frame">
+        <div class="portrait-accent" aria-hidden="true"></div>
+        <img
+          class="portrait-img"
+          [src]="profile.photoUrl"
+          [alt]="i18n.content().hero.photoAlt"
+          width="340"
+          height="420"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </div>
+</section>

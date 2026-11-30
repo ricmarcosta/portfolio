@@ -1,0 +1,123 @@
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .timeline {
+    padding-left: 1.75rem;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0.45rem;
+    top: 1.5rem;
+    bottom: 1.5rem;
+    width: 2px;
+    background: linear-gradient(180deg, var(--accent), var(--border-subtle));
+    border-radius: 999px;
+  }
+}
+
+.timeline-item {
+  position: relative;
+  padding: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .timeline-item {
+    padding: 1.85rem 2rem;
+  }
+}
+
+.timeline-marker {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .timeline-marker {
+    display: block;
+    position: absolute;
+    left: -1.68rem;
+    top: 2rem;
+    width: 0.85rem;
+    height: 0.85rem;
+    border-radius: 999px;
+    background: var(--accent);
+    border: 3px solid var(--bg-page);
+    box-shadow: 0 0 0 2px var(--accent-ring);
+  }
+}
+
+.item-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.15rem;
+}
+
+@media (min-width: 680px) {
+  .item-top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+}
+
+.item-role {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.item-company {
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 0.96rem;
+}
+
+.item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.85rem;
+  align-items: center;
+}
+
+@media (min-width: 680px) {
+  .item-meta {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.2rem;
+    flex-shrink: 0;
+  }
+}
+
+.period {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  background: var(--bg-subtle);
+  padding: 0.24rem 0.62rem;
+  border-radius: 0.45rem;
+}
+
+.location {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.highlights {
+  margin: 0 0 1.25rem;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+}
+
+.highlights li::marker {
+  color: var(--accent);
+}

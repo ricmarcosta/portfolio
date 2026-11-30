@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "pageTitle": "Ricardo Baena da Costa — Computer Engineering & Portfolio",
+    "description": "Portfolio and Curriculum Vitae of Ricardo Baena da Costa — Computer Engineering student (PUCPR / UTT) experienced in software development, RPA automation, data pipelines, and embedded systems.",
+    "langName": "English"
+  },
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "skills": "Skills",
+    "contact": "Contact",
+    "viewCv": "CV (PDF)",
+    "toggleThemeLight": "Switch to light theme",
+    "toggleThemeDark": "Switch to dark theme",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "languageLabel": "Select language"
+  },
+  "hero": {
+    "badge": "Open to a 6-month assistant engineer internship",
+    "greeting": "Hello, I am",
+    "role": "Computer Engineering Student • Software, Automation & Data",
+    "subtitle": "Undergraduate at PUCPR (Brazil) and exchange student at Université de Technologie de Troyes (France). I build software applications, process automations, ETL data pipelines, and embedded systems.",
+    "locationTag": "Brazilian • Exchange in Troyes, France",
+    "degreeTag": "B.Sc. Computer Engineering • MS AI-102",
+    "ctaPdf": "View Resume (PDF)",
+    "ctaContact": "Get in touch",
+    "photoAlt": "Professional portrait of Ricardo Baena da Costa"
+  },
+  "about": {
+    "eyebrow": "About Me",
+    "title": "Engineering, automation, and innovation with hands-on impact",
+    "paragraphs": [
+      "I am a Computer Engineering student at the Pontifical Catholic University of Paraná (PUCPR) in Brazil and currently an exchange student majoring in Computer Science and Information Systems at the University of Technology of Troyes (UTT) in France.",
+      "Throughout my academic and professional journey, I have built concrete experience in software development (.NET, ASP.NET Core, and Python), internal process automation (RPA with Python and Power Automate), data pipelines (ETL with Airflow, PDI, SSIS, SQL Server, and Oracle), and embedded systems (Arduino and Raspberry Pi).",
+      "Motivated, curious, and results-oriented, I value teamwork and continuous learning in dynamic environments — eager to contribute to projects combining engineering, technology, and meaningful innovation."
+    ],
+    "focusTitle": "Core Focus Areas",
+    "focusAreas": [
+      "Software Development (.NET & Python)",
+      "Process Automation (RPA & Power Automate)",
+      "Data Engineering & Analytics (ETL & SQL)",
+      "Embedded Systems & System Integration"
+    ],
+    "metrics": [
+      {
+        "value": "3+",
+        "label": "Years of hands-on tech internship experience"
+      },
+      {
+        "value": "3",
+        "label": "Languages: Portuguese, English & French"
+      },
+      {
+        "value": "2",
+        "label": "Countries of academic study (Brazil & France)"
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Professional Experience",
+    "title": "Practical experience across software, automation, and data",
+    "subtitle": "Delivering production automations, data pipelines, and integrated enterprise applications.",
+    "items": [
+      {
+        "id": "britania-philco",
+        "role": "Intern — Automation and Data Team",
+        "company": "Britânia Eletrodomésticos S.A. / Philco Eletrônicos S.A.",
+        "location": "Brazil",
+        "period": "Sept. 2024 – Aug. 2025",
+        "highlights": [
+          "Automated internal business processes (RPA) using Python and Microsoft Power Automate to streamline operational workflows.",
+          "Developed and maintained ETL data pipelines using PDI (Pentaho Data Integration), SSIS, SQL Server, Oracle, DBeaver, Apache Airflow, and Grafana.",
+          "Structured databases and optimized data and process reliability across teams."
+        ],
+        "tags": ["Python", "Power Automate", "RPA", "Apache Airflow", "PDI", "SSIS", "SQL Server", "Oracle", "Grafana"]
+      },
+      {
+        "id": "mps-informatica",
+        "role": "Software Development Intern",
+        "company": "MPS Informática Ltda",
+        "location": "Brazil",
+        "period": "Aug. 2022 – Aug. 2024",
+        "highlights": [
+          "Built and maintained web and backend applications using .NET, ASP.NET Core, Razor, and Python.",
+          "Integrated enterprise software with Asterisk telephony and the WhatsApp Cloud API.",
+          "Handled basic DevOps configurations, Linux environments, database management, and technical support.",
+          "Developed embedded systems projects utilizing Raspberry Pi and Arduino."
+        ],
+        "tags": [".NET", "ASP.NET Core", "Razor", "Python", "Asterisk", "WhatsApp Cloud API", "Linux", "Raspberry Pi", "Arduino"]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Selected Projects",
+    "title": "Bridging academic engineering and real-world industry needs",
+    "subtitle": "Technical highlights spanning embedded hardware, data orchestration, RPA, and backend integrations.",
+    "items": [
+      {
+        "id": "assistive-device",
+        "title": "Assistive Device for Visually Impaired Users",
+        "context": "PUCPR • Engineering Project",
+        "category": "Embedded Systems",
+        "summary": "Designed and built an embedded prototype combining proximity sensors and vibration feedback to enhance spatial awareness and independence.",
+        "impact": "Combined electronics, digital logic, and embedded programming into an accessible human-centered hardware prototype.",
+        "tags": ["Embedded Systems", "Sensors", "Haptic Feedback", "C/C++", "Electronics"],
+        "icon": "hardware"
+      },
+      {
+        "id": "rpa-etl-pipelines",
+        "title": "Enterprise RPA & ETL Data Pipelines",
+        "context": "Britânia / Philco • Automation & Data",
+        "category": "Data Engineering & RPA",
+        "summary": "Engineered automated workflows and scheduled ETL pipelines connecting Oracle and SQL Server databases with orchestration and dashboard monitoring.",
+        "impact": "Improved data consistency and operational efficiency with Apache Airflow scheduling and Grafana observability.",
+        "tags": ["Python", "Power Automate", "Apache Airflow", "PDI", "SSIS", "SQL Server", "Oracle", "Grafana"],
+        "icon": "pipeline"
+      },
+      {
+        "id": "omnichannel-integration",
+        "title": "Omnichannel Telephony & WhatsApp Integration",
+        "context": "MPS Informática • Backend Engineering",
+        "category": "System Integration",
+        "summary": "Integrated .NET / ASP.NET Core business applications with Asterisk telephony and the official WhatsApp Cloud API.",
+        "impact": "Enabled automated real-time communication workflows deployed on Linux infrastructure with managed databases.",
+        "tags": ["C#", "ASP.NET Core", "Razor", "Asterisk", "WhatsApp Cloud API", "Linux"],
+        "icon": "integration"
+      },
+      {
+        "id": "iot-cad-prototyping",
+        "title": "IoT Prototyping, Electronics & 3D CAD Modeling",
+        "context": "MPS Informática & PUCPR",
+        "category": "Hardware & IoT",
+        "summary": "Hands-on prototyping combining Raspberry Pi, Arduino, digital logic, microelectronics, and 3D mechanical modeling in SolidWorks.",
+        "impact": "Multidisciplinary engineering foundation connecting high-level software with physical hardware systems.",
+        "tags": ["Raspberry Pi", "Arduino", "SolidWorks", "Python", "Microelectronics"],
+        "icon": "iot"
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "Education & Certifications",
+    "title": "International engineering background and continuous growth",
+    "subtitle": "Bilingual technical education, Computer Engineering degree, and academic exchange in France.",
+    "currentBadge": "In Progress",
+    "certificationsTitle": "Certifications",
+    "languagesTitle": "Languages",
+    "items": [
+      {
+        "id": "utt",
+        "institution": "Université de Technologie de Troyes (UTT)",
+        "degree": "Exchange Program — Computer Science & Information Systems",
+        "location": "Troyes, France",
+        "period": "2025 – Present",
+        "current": true,
+        "details": [
+          "Coursework in computer networks and information systems.",
+          "International immersion strengthening English and French proficiency."
+        ]
+      },
+      {
+        "id": "pucpr",
+        "institution": "Pontifícia Universidade Católica do Paraná (PUCPR)",
+        "degree": "Bachelor's in Computer Engineering",
+        "location": "Brazil",
+        "period": "2021 – Present",
+        "current": true,
+        "details": [
+          "Programming in Python, C, C++, Java, and Assembly, alongside SQL fundamentals.",
+          "Strong background in electronics, microelectronics, digital logic, and 3D modeling with SolidWorks.",
+          "Developed an assistive device for visually impaired users using sensors and vibration."
+        ]
+      },
+      {
+        "id": "senai",
+        "institution": "Serviço Nacional de Aprendizagem Industrial (SENAI)",
+        "degree": "Technical Degree in Systems Development (Bilingual)",
+        "location": "Brazil",
+        "period": "Completed 2020",
+        "details": [
+          "Systems development aligned with software quality and security standards.",
+          "Hands-on foundation in PHP, C++, C#, Python, and Microsoft Office."
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "code": "MS AI-102",
+        "name": "Designing and Implementing a Microsoft Azure AI Solution",
+        "issuer": "Microsoft"
+      }
+    ],
+    "spokenLanguages": [
+      {
+        "name": "Portuguese",
+        "level": "Native",
+        "percent": 100
+      },
+      {
+        "name": "English",
+        "level": "B2 Level",
+        "percent": 80
+      },
+      {
+        "name": "French",
+        "level": "B1 Level",
+        "percent": 65
+      }
+    ]
+  },
+  "skills": {
+    "eyebrow": "Technical Skills",
+    "title": "Multidisciplinary stack across software, data, and hardware",
+    "subtitle": "Core technologies applied across enterprise internships and engineering projects.",
+    "groups": [
+      {
+        "id": "languages",
+        "title": "Programming Languages",
+        "items": ["C#", "Python", "Java", "C / C++", "SQL", "PHP", "Assembly"]
+      },
+      {
+        "id": "frameworks-rpa",
+        "title": "Frameworks, Automation & ETL",
+        "items": [".NET", "ASP.NET Core", "Razor", "Power Automate", "Apache Airflow", "PDI (Pentaho)", "SSIS"]
+      },
+      {
+        "id": "databases",
+        "title": "Databases & Monitoring",
+        "items": ["SQL Server", "Oracle", "DBeaver", "Grafana"]
+      },
+      {
+        "id": "embedded",
+        "title": "Embedded Systems & Engineering",
+        "items": ["Raspberry Pi", "Arduino", "SolidWorks (3D)", "Electronics", "Digital Logic"]
+      },
+      {
+        "id": "infra",
+        "title": "Infrastructure & Integrations",
+        "items": ["Docker", "Linux", "Asterisk", "WhatsApp Cloud API", "Basic DevOps"]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's connect on internships and engineering projects",
+    "subtitle": "Available for interviews, assistant engineer internships in software, automation, or data, and technical collaborations.",
+    "emailLabel": "Direct Email",
+    "copyEmail": "Copy email",
+    "copied": "Copied!",
+    "sendEmail": "Send email",
+    "linkedinLabel": "LinkedIn",
+    "instagramLabel": "Instagram",
+    "githubLabel": "GitHub",
+    "privacyNote": "For privacy, personal phone number and residential address are shared only upon direct contact."
+  },
+  "footer": {
+    "roleSummary": "Computer Engineering • Software, Automation & Data",
+    "backToTop": "Back to top",
+    "builtWith": "Built with Angular • Hosted on GitHub Pages"
+  },
+  "pdfModal": {
+    "title": "PDF Resume not added yet",
+    "description": "For privacy, original local PDFs are excluded from version control. To enable direct viewing of the English PDF resume, place a sanitized copy (without phone/address) at:",
+    "expectedPathLabel": "Expected path in repository:",
+    "printFallback": "Print / Save page as PDF",
+    "close": "Close"
+  }
+}

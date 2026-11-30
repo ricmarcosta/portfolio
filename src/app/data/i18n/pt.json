@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "pageTitle": "Ricardo Baena da Costa — Engenharia de Computação & Portfólio",
+    "description": "Portfólio e Curriculum Vitae de Ricardo Baena da Costa — estudante de Engenharia de Computação (PUCPR / UTT), com experiência em desenvolvimento de software, automação RPA, pipelines de dados e sistemas embarcados.",
+    "langName": "Português"
+  },
+  "nav": {
+    "about": "Sobre",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "education": "Formação",
+    "skills": "Habilidades",
+    "contact": "Contato",
+    "viewCv": "CV (PDF)",
+    "toggleThemeLight": "Ativar tema claro",
+    "toggleThemeDark": "Ativar tema escuro",
+    "openMenu": "Abrir menu de navegação",
+    "closeMenu": "Fechar menu de navegação",
+    "languageLabel": "Selecionar idioma"
+  },
+  "hero": {
+    "badge": "Aberto a estágio em engenharia (6 meses)",
+    "greeting": "Olá, eu sou",
+    "role": "Estudante de Engenharia de Computação • Software, Automação & Dados",
+    "subtitle": "Graduando na PUCPR (Brasil) em intercâmbio na Université de Technologie de Troyes (França). Construo software, automações de processos, pipelines de dados e soluções com sistemas embarcados.",
+    "locationTag": "Brasil • Intercâmbio em Troyes, França",
+    "degreeTag": "Engenharia de Computação • MS AI-102",
+    "ctaPdf": "Visualizar Currículo (PDF)",
+    "ctaContact": "Entrar em contato",
+    "photoAlt": "Retrato profissional de Ricardo Baena da Costa"
+  },
+  "about": {
+    "eyebrow": "Sobre mim",
+    "title": "Engenharia, automação e inovação com visão prática",
+    "paragraphs": [
+      "Sou estudante de Engenharia de Computação pela Pontifícia Universidade Católica do Paraná (PUCPR), no Brasil, e atualmente realizo intercâmbio em Ciência da Computação e Sistemas de Informação na Université de Technologie de Troyes (UTT), na França.",
+      "Ao longo da minha trajetória acadêmica e profissional, adquiri experiência concreta em desenvolvimento de software (.NET, ASP.NET Core e Python), automação de processos internos (RPA com Python e Power Automate), engenharia de dados (pipelines ETL, bancos SQL Server e Oracle) e sistemas embarcados com Arduino e Raspberry Pi.",
+      "Motivado, curioso e orientado a resultados, valorizo o trabalho em equipe e o aprendizado contínuo em ambientes dinâmicos — buscando contribuir em projetos que unam engenharia, tecnologia e impacto real."
+    ],
+    "focusTitle": "Áreas de atuação",
+    "focusAreas": [
+      "Desenvolvimento de Software (.NET & Python)",
+      "Automação de Processos (RPA & Power Automate)",
+      "Engenharia e Análise de Dados (ETL & SQL)",
+      "Sistemas Embarcados & Integração de Sistemas"
+    ],
+    "metrics": [
+      {
+        "value": "3+",
+        "label": "Anos de experiência em estágios de tecnologia"
+      },
+      {
+        "value": "3",
+        "label": "Idiomas: Português, Inglês e Francês"
+      },
+      {
+        "value": "2",
+        "label": "Países de formação acadêmica (Brasil & França)"
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Experiência Profissional",
+    "title": "Trajetória prática em desenvolvimento, automação e dados",
+    "subtitle": "Atuação direta em times de engenharia, dados e desenvolvimento de aplicações corporativas.",
+    "items": [
+      {
+        "id": "britania-philco",
+        "role": "Estagiário — Equipe de Automação e Dados",
+        "company": "Britânia Eletrodomésticos S.A. / Philco Eletrônicos S.A.",
+        "location": "Brasil",
+        "period": "Set. 2024 – Ago. 2025",
+        "highlights": [
+          "Automação de processos internos (RPA) utilizando Python e Microsoft Power Automate para eliminar tarefas manuais repetitivas.",
+          "Desenvolvimento e manutenção de pipelines de dados (ETL) com PDI (Pentaho Data Integration), SSIS, SQL Server, Oracle, DBeaver, Apache Airflow e monitoramento via Grafana.",
+          "Estruturação de bancos de dados e otimização contínua de rotinas e fluxos operacionais."
+        ],
+        "tags": ["Python", "Power Automate", "RPA", "Apache Airflow", "PDI", "SSIS", "SQL Server", "Oracle", "Grafana"]
+      },
+      {
+        "id": "mps-informatica",
+        "role": "Estagiário em Desenvolvimento de Software",
+        "company": "MPS Informática Ltda",
+        "location": "Brasil",
+        "period": "Ago. 2022 – Ago. 2024",
+        "highlights": [
+          "Desenvolvimento de aplicações corporativas com .NET, ASP.NET Core, Razor e Python.",
+          "Integração de sistemas de comunicação com Asterisk (telefonia) e WhatsApp Cloud API.",
+          "Configurações básicas de DevOps, atuação em ambiente Linux, gestão de bancos de dados e suporte técnico.",
+          "Desenvolvimento de projetos envolvendo sistemas embarcados com Raspberry Pi e Arduino."
+        ],
+        "tags": [".NET", "ASP.NET Core", "Razor", "Python", "Asterisk", "WhatsApp Cloud API", "Linux", "Raspberry Pi", "Arduino"]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projetos & Iniciativas",
+    "title": "Soluções desenvolvidas entre a academia e a indústria",
+    "subtitle": "Destaques técnicos que conectam hardware, automação inteligente, dados e integração de sistemas.",
+    "items": [
+      {
+        "id": "assistive-device",
+        "title": "Dispositivo Assistivo para Pessoas com Deficiência Visual",
+        "context": "PUCPR • Projeto de Engenharia",
+        "category": "Sistemas Embarcados",
+        "summary": "Desenvolvimento de um protótipo embarcado combinando sensores de proximidade e feedback tátil por vibração para auxiliar na orientação espacial.",
+        "impact": "Integração completa de eletrônica, lógica digital e programação embarcada com foco em acessibilidade.",
+        "tags": ["Sistemas Embarcados", "Sensores", "Feedback Háptico", "C/C++", "Eletrônica"],
+        "icon": "hardware"
+      },
+      {
+        "id": "rpa-etl-pipelines",
+        "title": "Pipelines ETL & Automação Corporativa (RPA)",
+        "context": "Britânia / Philco • Automação e Dados",
+        "category": "Engenharia de Dados & RPA",
+        "summary": "Construção e manutenção de rotinas automatizadas de extração, transformação e carga entre Oracle e SQL Server com orquestração e observabilidade.",
+        "impact": "Maior confiabilidade no fluxo de dados corporativos e redução de esforço operacional com monitoramento em Grafana.",
+        "tags": ["Python", "Power Automate", "Apache Airflow", "PDI", "SSIS", "SQL Server", "Oracle", "Grafana"],
+        "icon": "pipeline"
+      },
+      {
+        "id": "omnichannel-integration",
+        "title": "Integração Omnichannel com Asterisk e WhatsApp Cloud API",
+        "context": "MPS Informática • Desenvolvimento Backend",
+        "category": "Integração de Sistemas",
+        "summary": "Conexão de aplicações web .NET e ASP.NET Core a serviços de telefonia Asterisk e mensageria oficial via WhatsApp Cloud API.",
+        "impact": "Comunicação integrada e automatizada rodando em infraestrutura Linux com gestão estruturada de dados.",
+        "tags": ["C#", "ASP.NET Core", "Razor", "Asterisk", "WhatsApp Cloud API", "Linux"],
+        "icon": "integration"
+      },
+      {
+        "id": "iot-cad-prototyping",
+        "title": "Prototipagem IoT, Eletrônica e Modelagem 3D",
+        "context": "MPS Informática & PUCPR",
+        "category": "Hardware & IoT",
+        "summary": "Projetos práticos integrando Raspberry Pi, Arduino, lógica digital, microeletrônica e modelagem mecânica em 3D utilizando SolidWorks.",
+        "impact": "Visão multidisciplinar unindo software de alto nível, controle de hardware e modelagem física.",
+        "tags": ["Raspberry Pi", "Arduino", "SolidWorks", "Python", "Microeletrônica"],
+        "icon": "iot"
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "Formação & Certificações",
+    "title": "Base acadêmica internacional e aprendizado contínuo",
+    "subtitle": "Formação técnica bilíngue, graduação em Engenharia de Computação e intercâmbio na França.",
+    "currentBadge": "Em andamento",
+    "certificationsTitle": "Certificações",
+    "languagesTitle": "Idiomas",
+    "items": [
+      {
+        "id": "utt",
+        "institution": "Université de Technologie de Troyes (UTT)",
+        "degree": "Intercâmbio — Ciência da Computação e Sistemas de Informação",
+        "location": "Troyes, França",
+        "period": "2025 – Atual",
+        "current": true,
+        "details": [
+          "Disciplinas em redes de computadores e sistemas de informação.",
+          "Imersão internacional com aprimoramento contínuo em inglês e francês."
+        ]
+      },
+      {
+        "id": "pucpr",
+        "institution": "Pontifícia Universidade Católica do Paraná (PUCPR)",
+        "degree": "Bacharelado em Engenharia de Computação",
+        "location": "Brasil",
+        "period": "2021 – Atual",
+        "current": true,
+        "details": [
+          "Programação em Python, C, C++, Java e Assembly, além de SQL.",
+          "Base sólida em eletrônica, microeletrônica, lógica digital e modelagem 3D com SolidWorks.",
+          "Desenvolvimento de dispositivo assistivo para pessoas com deficiência visual (sensores + vibração)."
+        ]
+      },
+      {
+        "id": "senai",
+        "institution": "Serviço Nacional de Aprendizagem Industrial (SENAI)",
+        "degree": "Curso Técnico em Desenvolvimento de Sistemas (Bilíngue)",
+        "location": "Brasil",
+        "period": "Concluído em 2020",
+        "details": [
+          "Desenvolvimento de sistemas alinhado a normas de qualidade e segurança.",
+          "Prática com PHP, C++, C#, Python e ferramentas Microsoft Office."
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "code": "MS AI-102",
+        "name": "Designing and Implementing a Microsoft Azure AI Solution",
+        "issuer": "Microsoft"
+      }
+    ],
+    "spokenLanguages": [
+      {
+        "name": "Português",
+        "level": "Nativo",
+        "percent": 100
+      },
+      {
+        "name": "Inglês",
+        "level": "Nível B2",
+        "percent": 80
+      },
+      {
+        "name": "Francês",
+        "level": "Nível B1",
+        "percent": 65
+      }
+    ]
+  },
+  "skills": {
+    "eyebrow": "Competências Técnicas",
+    "title": "Stack multidisciplinar de software, dados e hardware",
+    "subtitle": "Ferramentas e tecnologias aplicadas em produção e projetos de engenharia.",
+    "groups": [
+      {
+        "id": "languages",
+        "title": "Linguagens de Programação",
+        "items": ["C#", "Python", "Java", "C / C++", "SQL", "PHP", "Assembly"]
+      },
+      {
+        "id": "frameworks-rpa",
+        "title": "Frameworks, Automação & ETL",
+        "items": [".NET", "ASP.NET Core", "Razor", "Power Automate", "Apache Airflow", "PDI (Pentaho)", "SSIS"]
+      },
+      {
+        "id": "databases",
+        "title": "Bancos de Dados & Observabilidade",
+        "items": ["SQL Server", "Oracle", "DBeaver", "Grafana"]
+      },
+      {
+        "id": "embedded",
+        "title": "Sistemas Embarcados & Engenharia",
+        "items": ["Raspberry Pi", "Arduino", "SolidWorks (3D)", "Eletrônica", "Lógica Digital"]
+      },
+      {
+        "id": "infra",
+        "title": "Infraestrutura & Integrações",
+        "items": ["Docker", "Linux", "Asterisk", "WhatsApp Cloud API", "DevOps Básico"]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Vamos conversar sobre oportunidades e projetos?",
+    "subtitle": "Estou disponível para entrevistas, estágios em engenharia de software, automação ou dados e colaborações técnicas.",
+    "emailLabel": "E-mail profissional",
+    "copyEmail": "Copiar e-mail",
+    "copied": "Copiado!",
+    "sendEmail": "Enviar mensagem",
+    "linkedinLabel": "LinkedIn",
+    "instagramLabel": "Instagram",
+    "githubLabel": "GitHub",
+    "privacyNote": "Por privacidade, telefone pessoal e endereço residencial são compartilhados apenas mediante contato direto."
+  },
+  "footer": {
+    "roleSummary": "Engenharia de Computação • Software, Automação & Dados",
+    "backToTop": "Voltar ao topo",
+    "builtWith": "Desenvolvido em Angular • Hospedado no GitHub Pages"
+  },
+  "pdfModal": {
+    "title": "Currículo em PDF ainda não adicionado",
+    "description": "Por privacidade, os arquivos originais não foram publicados automaticamente. Para ativar a visualização direta do PDF em Português, adicione uma versão sem telefone/endereço no caminho abaixo:",
+    "expectedPathLabel": "Caminho esperado no projeto:",
+    "printFallback": "Imprimir / Salvar página como PDF",
+    "close": "Fechar"
+  }
+}

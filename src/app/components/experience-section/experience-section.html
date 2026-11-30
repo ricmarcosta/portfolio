@@ -1,0 +1,39 @@
+<section id="experience" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">{{ i18n.content().experience.eyebrow }}</span>
+      <h2 class="section-title">{{ i18n.content().experience.title }}</h2>
+      <p class="section-subtitle">{{ i18n.content().experience.subtitle }}</p>
+    </div>
+
+    <div class="timeline">
+      @for (item of i18n.content().experience.items; track item.id) {
+        <article class="timeline-item surface-card">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="item-top">
+            <div>
+              <h3 class="item-role">{{ item.role }}</h3>
+              <p class="item-company">{{ item.company }}</p>
+            </div>
+            <div class="item-meta">
+              <span class="period mono">{{ item.period }}</span>
+              <span class="location">{{ item.location }}</span>
+            </div>
+          </div>
+
+          <ul class="highlights">
+            @for (point of item.highlights; track point) {
+              <li>{{ point }}</li>
+            }
+          </ul>
+
+          <ul class="tag-list">
+            @for (tag of item.tags; track tag) {
+              <li class="tag">{{ tag }}</li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</section>

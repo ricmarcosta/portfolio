@@ -1,0 +1,123 @@
+<header class="navbar no-print">
+  <div class="container navbar-inner">
+    <a class="brand" href="#top" (click)="closeMenu()">
+      <span class="brand-mark mono" aria-hidden="true">{{ profile.initials }}</span>
+      <span class="brand-name">{{ profile.shortName }}</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">{{ i18n.content().nav.about }}</a>
+      <a href="#experience">{{ i18n.content().nav.experience }}</a>
+      <a href="#projects">{{ i18n.content().nav.projects }}</a>
+      <a href="#education">{{ i18n.content().nav.education }}</a>
+      <a href="#skills">{{ i18n.content().nav.skills }}</a>
+      <a href="#contact">{{ i18n.content().nav.contact }}</a>
+    </nav>
+
+    <div class="nav-controls">
+      <div
+        class="lang-switcher"
+        role="group"
+        [attr.aria-label]="i18n.content().nav.languageLabel"
+      >
+        @for (lang of i18n.supportedLanguages; track lang.code) {
+          <button
+            type="button"
+            class="lang-btn mono"
+            [class.active]="i18n.currentLang() === lang.code"
+            [attr.aria-pressed]="i18n.currentLang() === lang.code"
+            [title]="lang.nativeName"
+            (click)="selectLanguage(lang.code)"
+          >
+            {{ lang.label }}
+          </button>
+        }
+      </div>
+
+      <button
+        type="button"
+        class="icon-btn"
+        [attr.aria-label]="
+          theme.theme() === 'dark'
+            ? i18n.content().nav.toggleThemeLight
+            : i18n.content().nav.toggleThemeDark
+        "
+        [title]="
+          theme.theme() === 'dark'
+            ? i18n.content().nav.toggleThemeLight
+            : i18n.content().nav.toggleThemeDark
+        "
+        (click)="theme.toggleTheme()"
+      >
+        @if (theme.theme() === 'dark') {
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+        } @else {
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        }
+      </button>
+
+      <button
+        type="button"
+        class="cv-pill"
+        (click)="openCv()"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <line x1="16" y1="13" x2="8" y2="13"></line>
+          <line x1="16" y1="17" x2="8" y2="17"></line>
+        </svg>
+        <span>{{ i18n.content().nav.viewCv }}</span>
+      </button>
+
+      <button
+        type="button"
+        class="icon-btn menu-toggle"
+        [attr.aria-expanded]="menuOpen()"
+        [attr.aria-label]="menuOpen() ? i18n.content().nav.closeMenu : i18n.content().nav.openMenu"
+        (click)="toggleMenu()"
+      >
+        @if (menuOpen()) {
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        } @else {
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        }
+      </button>
+    </div>
+  </div>
+
+  @if (menuOpen()) {
+    <div class="mobile-drawer">
+      <div class="container drawer-links">
+        <a href="#about" (click)="closeMenu()">{{ i18n.content().nav.about }}</a>
+        <a href="#experience" (click)="closeMenu()">{{ i18n.content().nav.experience }}</a>
+        <a href="#projects" (click)="closeMenu()">{{ i18n.content().nav.projects }}</a>
+        <a href="#education" (click)="closeMenu()">{{ i18n.content().nav.education }}</a>
+        <a href="#skills" (click)="closeMenu()">{{ i18n.content().nav.skills }}</a>
+        <a href="#contact" (click)="closeMenu()">{{ i18n.content().nav.contact }}</a>
+        <button type="button" class="btn btn-primary drawer-cv" (click)="openCv()">
+          {{ i18n.content().hero.ctaPdf }} ({{ i18n.currentLang().toUpperCase() }})
+        </button>
+      </div>
+    </div>
+  }
+</header>

@@ -1,0 +1,22 @@
+<section id="skills" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">{{ i18n.content().skills.eyebrow }}</span>
+      <h2 class="section-title">{{ i18n.content().skills.title }}</h2>
+      <p class="section-subtitle">{{ i18n.content().skills.subtitle }}</p>
+    </div>
+
+    <div class="skills-grid">
+      @for (group of i18n.content().skills.groups; track group.id) {
+        <article class="skill-group surface-card">
+          <h3 class="group-title">{{ group.title }}</h3>
+          <ul class="tag-list">
+            @for (skill of group.items; track skill) {
+              <li class="tag skill-tag">{{ skill }}</li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,79 @@
+<app-navbar />
+
+<main>
+  <app-hero />
+
+  <hr class="section-divider" />
+
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-narrative">
+          <span class="eyebrow">{{ i18n.content().about.eyebrow }}</span>
+          <h2 class="section-title">{{ i18n.content().about.title }}</h2>
+          <div class="about-paragraphs">
+            @for (paragraph of i18n.content().about.paragraphs; track paragraph) {
+              <p>{{ paragraph }}</p>
+            }
+          </div>
+        </div>
+
+        <aside class="about-side">
+          <div class="metrics-grid">
+            @for (metric of i18n.content().about.metrics; track metric.label) {
+              <div class="metric-card surface-card">
+                <span class="metric-value mono">{{ metric.value }}</span>
+                <span class="metric-label">{{ metric.label }}</span>
+              </div>
+            }
+          </div>
+
+          <div class="focus-card surface-card">
+            <h3 class="focus-title">{{ i18n.content().about.focusTitle }}</h3>
+            <ul class="focus-list">
+              @for (area of i18n.content().about.focusAreas; track area) {
+                <li>{{ area }}</li>
+              }
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider" />
+
+  <app-experience-section />
+
+  <hr class="section-divider" />
+
+  <app-projects-section />
+
+  <hr class="section-divider" />
+
+  <app-education-section />
+
+  <hr class="section-divider" />
+
+  <app-skills-section />
+
+  <hr class="section-divider" />
+
+  <app-contact-section />
+</main>
+
+<footer class="footer no-print">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-name">{{ profile.fullName }}</p>
+      <p class="footer-sub">{{ i18n.content().footer.roleSummary }}</p>
+    </div>
+
+    <div class="footer-right">
+      <p class="footer-meta">{{ i18n.content().footer.builtWith }} • &copy; {{ currentYear }}</p>
+      <a class="back-top mono" href="#top">&uarr; {{ i18n.content().footer.backToTop }}</a>
+    </div>
+  </div>
+</footer>
+
+<app-pdf-notice-modal />

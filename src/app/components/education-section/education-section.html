@@ -1,0 +1,69 @@
+<section id="education" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">{{ i18n.content().education.eyebrow }}</span>
+      <h2 class="section-title">{{ i18n.content().education.title }}</h2>
+      <p class="section-subtitle">{{ i18n.content().education.subtitle }}</p>
+    </div>
+
+    <div class="edu-layout">
+      <div class="edu-list">
+        @for (item of i18n.content().education.items; track item.id) {
+          <article class="edu-card surface-card">
+            <div class="edu-top">
+              <div>
+                <h3 class="edu-institution">{{ item.institution }}</h3>
+                <p class="edu-degree">{{ item.degree }}</p>
+              </div>
+              <div class="edu-meta">
+                @if (item.current) {
+                  <span class="current-pill">{{ i18n.content().education.currentBadge }}</span>
+                }
+                <span class="edu-period mono">{{ item.period }}</span>
+                <span class="edu-location">{{ item.location }}</span>
+              </div>
+            </div>
+
+            <ul class="edu-details">
+              @for (detail of item.details; track detail) {
+                <li>{{ detail }}</li>
+              }
+            </ul>
+          </article>
+        }
+      </div>
+
+      <aside class="edu-sidebar">
+        <div class="side-card surface-card">
+          <h3 class="side-title">{{ i18n.content().education.certificationsTitle }}</h3>
+          @for (cert of i18n.content().education.certifications; track cert.code) {
+            <div class="cert-item">
+              <span class="cert-badge mono">{{ cert.code }}</span>
+              <div>
+                <p class="cert-name">{{ cert.name }}</p>
+                <p class="cert-issuer">{{ cert.issuer }}</p>
+              </div>
+            </div>
+          }
+        </div>
+
+        <div class="side-card surface-card">
+          <h3 class="side-title">{{ i18n.content().education.languagesTitle }}</h3>
+          <div class="lang-list">
+            @for (lang of i18n.content().education.spokenLanguages; track lang.name) {
+              <div class="lang-item">
+                <div class="lang-head">
+                  <span class="lang-name">{{ lang.name }}</span>
+                  <span class="lang-level mono">{{ lang.level }}</span>
+                </div>
+                <div class="lang-bar" role="progressbar" [attr.aria-valuenow]="lang.percent" aria-valuemin="0" aria-valuemax="100" [attr.aria-label]="lang.name">
+                  <div class="lang-fill" [style.width.%]="lang.percent"></div>
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
