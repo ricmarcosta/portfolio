@@ -1,6 +1,6 @@
 {
   "meta": {
-    "pageTitle": "Ricardo Baena da Costa — Engenharia de Computação & Portfólio",
+    "pageTitle": "Ricardo Baena da Costa | Portfólio",
     "description": "Portfólio e Curriculum Vitae de Ricardo Baena da Costa — estudante de Engenharia de Computação (PUCPR / UTT), com experiência em desenvolvimento de software, automação RPA, pipelines de dados e sistemas embarcados.",
     "langName": "Português"
   },
@@ -252,7 +252,8 @@
   "footer": {
     "roleSummary": "Engenharia de Computação • Software, Automação & Dados",
     "backToTop": "Voltar ao topo",
-    "builtWith": "Desenvolvido em Angular • Hospedado no GitHub Pages"
+    "builtWith": "Desenvolvido em Angular • Hospedado no GitHub Pages",
+    "easterEggLabel": "Abrir mini-jogo Jornada Profissional"
   },
   "pdfModal": {
     "title": "Currículo em PDF ainda não adicionado",
@@ -260,5 +261,64 @@
     "expectedPathLabel": "Caminho esperado no projeto:",
     "printFallback": "Imprimir / Salvar página como PDF",
     "close": "Fechar"
+  },
+  "game": {
+    "title": "Jornada Profissional",
+    "subtitle": "Colete cada marco do currículo em ordem cronológica",
+    "startPrompt": "Use as setas, WASD ou deslize para começar",
+    "controlsHint": "Setas / WASD no desktop • Deslize ou botões no mobile",
+    "nextLabel": "Próximo marco",
+    "collectedLabel": "Conquista desbloqueada",
+    "initialStageLabel": "Início da Jornada",
+    "progressLabel": "Marcos",
+    "gameOverTitle": "Ops! Colisão com a própria trajetória",
+    "gameOverHint": "As paredes são livres, mas cuidado para não cruzar sua própria cauda.",
+    "restart": "Reiniciar",
+    "victoryTitle": "Você venceu!",
+    "victorySubtitle": "... mas a jornada continua",
+    "playAgain": "Jogar novamente",
+    "close": "Fechar",
+    "milestones": [
+      {
+        "id": "senai-2020",
+        "year": "2020",
+        "title": "SENAI — Técnico em Desenvolvimento de Sistemas",
+        "subtitle": "Formação técnica bilíngue",
+        "stageLabel": "Técnico em Sistemas",
+        "icon": "code"
+      },
+      {
+        "id": "pucpr-2021",
+        "year": "2021",
+        "title": "PUCPR — Engenharia de Computação",
+        "subtitle": "Início da graduação",
+        "stageLabel": "Estudante de Engenharia",
+        "icon": "cap"
+      },
+      {
+        "id": "mps-2022",
+        "year": "2022–2024",
+        "title": "MPS Informática — Estágio em Software",
+        "subtitle": ".NET, Python, APIs e Embarcados",
+        "stageLabel": "Dev Júnior",
+        "icon": "briefcase"
+      },
+      {
+        "id": "britania-2024",
+        "year": "2024–2025",
+        "title": "Britânia / Philco — Automação & Dados",
+        "subtitle": "RPA, Pipelines ETL, Airflow e SQL",
+        "stageLabel": "Automação & Dados",
+        "icon": "database"
+      },
+      {
+        "id": "utt-2025",
+        "year": "2025",
+        "title": "UTT (França) — Intercâmbio em TI",
+        "subtitle": "Ciência da Computação e SI",
+        "stageLabel": "Engenheiro Internacional",
+        "icon": "globe"
+      }
+    ]
   }
 }

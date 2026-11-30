@@ -1,6 +1,6 @@
 {
   "meta": {
-    "pageTitle": "Ricardo Baena da Costa — Génie Informatique & Portfolio",
+    "pageTitle": "Ricardo Baena da Costa | Portfolio",
     "description": "Portfolio et Curriculum Vitae de Ricardo Baena da Costa — étudiant en Génie Informatique (PUCPR / UTT), spécialisé en développement logiciel, automatisation RPA, pipelines de données et systèmes embarqués.",
     "langName": "Français"
   },
@@ -252,7 +252,8 @@
   "footer": {
     "roleSummary": "Génie Informatique • Logiciel, Automatisation & Données",
     "backToTop": "Haut de page",
-    "builtWith": "Développé avec Angular • Hébergé sur GitHub Pages"
+    "builtWith": "Développé avec Angular • Hébergé sur GitHub Pages",
+    "easterEggLabel": "Ouvrir le mini-jeu Parcours Professionnel"
   },
   "pdfModal": {
     "title": "CV au format PDF non encore ajouté",
@@ -260,5 +261,64 @@
     "expectedPathLabel": "Chemin attendu dans le projet :",
     "printFallback": "Imprimer / Enregistrer la page en PDF",
     "close": "Fermer"
+  },
+  "game": {
+    "title": "Parcours Professionnel",
+    "subtitle": "Collectez chaque étape du CV par ordre chronologique",
+    "startPrompt": "Utilisez les flèches, WASD ou glissez pour commencer",
+    "controlsHint": "Flèches / WASD sur ordinateur • Glisser ou boutons sur mobile",
+    "nextLabel": "Prochaine étape",
+    "collectedLabel": "Étape débloquée",
+    "initialStageLabel": "Début du Parcours",
+    "progressLabel": "Étapes",
+    "gameOverTitle": "Oups ! Collision avec votre propre parcours",
+    "gameOverHint": "Les murs se traversent librement, mais évitez de croiser votre queue.",
+    "restart": "Recommencer",
+    "victoryTitle": "Vous avez gagné !",
+    "victorySubtitle": "... mais le voyage continue",
+    "playAgain": "Rejouer",
+    "close": "Fermer",
+    "milestones": [
+      {
+        "id": "senai-2020",
+        "year": "2020",
+        "title": "SENAI — Développement de Systèmes",
+        "subtitle": "Diplôme technique bilingue",
+        "stageLabel": "Technicien Systèmes",
+        "icon": "code"
+      },
+      {
+        "id": "pucpr-2021",
+        "year": "2021",
+        "title": "PUCPR — Génie Informatique",
+        "subtitle": "Début de la licence",
+        "stageLabel": "Étudiant Ingénieur",
+        "icon": "cap"
+      },
+      {
+        "id": "mps-2022",
+        "year": "2022–2024",
+        "title": "MPS Informática — Stage Développement",
+        "subtitle": ".NET, Python, APIs & Embarqué",
+        "stageLabel": "Développeur Junior",
+        "icon": "briefcase"
+      },
+      {
+        "id": "britania-2024",
+        "year": "2024–2025",
+        "title": "Britânia / Philco — Automatisation & Données",
+        "subtitle": "RPA, Pipelines ETL, Airflow & SQL",
+        "stageLabel": "Automatisation & Données",
+        "icon": "database"
+      },
+      {
+        "id": "utt-2025",
+        "year": "2025",
+        "title": "UTT (France) — Échange Universitaire",
+        "subtitle": "Informatique et Systèmes d'Info",
+        "stageLabel": "Ingénieur International",
+        "icon": "globe"
+      }
+    ]
   }
 }

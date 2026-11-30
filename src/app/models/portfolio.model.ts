@@ -70,6 +70,36 @@ export interface HighlightMetric {
   readonly label: string;
 }
 
+export type MilestoneIconType = 'code' | 'cap' | 'briefcase' | 'database' | 'globe';
+
+export interface GameMilestone {
+  readonly id: string;
+  readonly year: string;
+  readonly title: string;
+  readonly subtitle: string;
+  readonly stageLabel: string;
+  readonly icon: MilestoneIconType;
+}
+
+export interface JourneyGameContent {
+  readonly title: string;
+  readonly subtitle: string;
+  readonly startPrompt: string;
+  readonly controlsHint: string;
+  readonly nextLabel: string;
+  readonly collectedLabel: string;
+  readonly initialStageLabel: string;
+  readonly progressLabel: string;
+  readonly gameOverTitle: string;
+  readonly gameOverHint: string;
+  readonly restart: string;
+  readonly victoryTitle: string;
+  readonly victorySubtitle: string;
+  readonly playAgain: string;
+  readonly close: string;
+  readonly milestones: readonly GameMilestone[];
+}
+
 export interface PortfolioContent {
   readonly meta: {
     readonly pageTitle: string;
@@ -155,6 +185,7 @@ export interface PortfolioContent {
     readonly roleSummary: string;
     readonly backToTop: string;
     readonly builtWith: string;
+    readonly easterEggLabel: string;
   };
   readonly pdfModal: {
     readonly title: string;
@@ -163,4 +194,5 @@ export interface PortfolioContent {
     readonly printFallback: string;
     readonly close: string;
   };
+  readonly game: JourneyGameContent;
 }

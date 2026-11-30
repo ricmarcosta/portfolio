@@ -39,4 +39,21 @@ describe('App', () => {
     theme.toggleTheme();
     expect(theme.theme()).not.toBe(initial);
   });
+
+  it('should provide localized Journey Game milestones and victory messages in PT, EN, and FR', () => {
+    const i18n = TestBed.inject(I18nService);
+
+    i18n.setLanguage('pt');
+    expect(i18n.content().game.milestones.length).toBe(5);
+    expect(i18n.content().game.victoryTitle).toBe('Você venceu!');
+    expect(i18n.content().game.victorySubtitle).toBe('... mas a jornada continua');
+
+    i18n.setLanguage('en');
+    expect(i18n.content().game.victoryTitle).toBe('You won!');
+    expect(i18n.content().game.victorySubtitle).toBe('... but the journey continues');
+
+    i18n.setLanguage('fr');
+    expect(i18n.content().game.victoryTitle).toBe('Vous avez gagné !');
+    expect(i18n.content().game.victorySubtitle).toBe('... mais le voyage continue');
+  });
 });

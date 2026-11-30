@@ -1,0 +1,107 @@
+@if (open()) {
+  <div class="game-backdrop no-print" (click)="closeModal()">
+    <div
+      class="game-modal surface-card"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="journey-game-title"
+      (click)="$event.stopPropagation()"
+    >
+      <div class="game-header">
+        <div>
+          <h3 id="journey-game-title">{{ i18n.content().game.title }}</h3>
+          <p class="game-sub">{{ i18n.content().game.subtitle }}</p>
+        </div>
+
+        <button
+          type="button"
+          class="close-btn"
+          [attr.aria-label]="i18n.content().game.close"
+          (click)="closeModal()"
+        >
+          &times;
+        </button>
+      </div>
+
+      <!-- Discreet HUD: evolution stage, progress, and unlocked/next milestone -->
+      <div class="game-hud">
+        <div class="hud-top">
+          <span class="stage-pill">{{ currentStageLabel() }}</span>
+          <span class="progress-pill mono">
+            {{ i18n.content().game.progressLabel }}: {{ collectedCount() }}/{{ totalMilestones() }}
+          </span>
+        </div>
+
+        <div class="hud-banner" aria-live="polite">
+          @if (lastCollectedMilestone(); as unlocked) {
+            <span class="hud-kicker mono">{{ i18n.content().game.collectedLabel }} • {{ unlocked.year }}</span>
+            <p class="hud-title">{{ unlocked.title }}</p>
+          } @else if (nextMilestone(); as first) {
+            <span class="hud-kicker mono">{{ i18n.content().game.nextLabel }} • {{ first.year }}</span>
+            <p class="hud-title">{{ first.title }}</p>
+          }
+        </div>
+      </div>
+
+      <!-- Canvas Stage -->
+      <div
+        class="board-shell"
+        (touchstart)="onTouchStart($event)"
+        (touchend)="onTouchEnd($event)"
+      >
+        <canvas #gameCanvas class="game-canvas" width="390" height="390"></canvas>
+
+        @if (status() === 'ready') {
+          <div class="board-hint mono">
+            {{ i18n.content().game.startPrompt }}
+          </div>
+        }
+
+        @if (status() === 'gameover') {
+          <div class="board-overlay">
+            <h4>{{ i18n.content().game.gameOverTitle }}</h4>
+            <p>{{ i18n.content().game.gameOverHint }}</p>
+            <button type="button" class="btn btn-primary btn-sm" (click)="resetGame()">
+              {{ i18n.content().game.restart }}
+            </button>
+          </div>
+        }
+
+        @if (status() === 'victory') {
+          <div class="board-overlay victory-overlay">
+            <span class="victory-mark" aria-hidden="true">&#10022;</span>
+            <h4 class="victory-title">{{ i18n.content().game.victoryTitle }}</h4>
+            <p class="victory-subtitle">{{ i18n.content().game.victorySubtitle }}</p>
+
+            <div class="victory-actions">
+              <button type="button" class="btn btn-primary btn-sm" (click)="resetGame()">
+                {{ i18n.content().game.playAgain }}
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" (click)="closeModal()">
+                {{ i18n.content().game.close }}
+              </button>
+            </div>
+          </div>
+        }
+      </div>
+
+      <!-- Mobile / On-screen Directional Pad -->
+      <div class="dpad" aria-label="Directional controls">
+        <button type="button" class="dpad-btn dpad-up" aria-label="Up" (click)="steer(0, -1)">
+          &#9650;
+        </button>
+        <button type="button" class="dpad-btn dpad-left" aria-label="Left" (click)="steer(-1, 0)">
+          &#9664;
+        </button>
+        <button type="button" class="dpad-btn dpad-down" aria-label="Down" (click)="steer(0, 1)">
+          &#9660;
+        </button>
+        <button type="button" class="dpad-btn dpad-right" aria-label="Right" (click)="steer(1, 0)">
+          &#9654;
+        </button>
+      </div>
+
+      <p class="controls-note mono">{{ i18n.content().game.controlsHint }}</p>
+    </div>
+  </div>
+}

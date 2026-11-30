@@ -133,6 +133,12 @@
   }
 }
 
+.footer-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
 .back-top {
   font-size: 0.8rem;
   font-weight: 600;
@@ -141,4 +147,31 @@
 
 .back-top:hover {
   text-decoration: underline;
+}
+
+.easter-egg-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  opacity: 0.55;
+  transition: opacity 0.2s ease, color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.easter-egg-btn svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.easter-egg-btn:hover,
+.easter-egg-btn:focus-visible {
+  opacity: 1;
+  color: var(--accent);
+  background: var(--petrol-soft);
+  border-color: var(--border-subtle);
+  transform: translateY(-1px);
 }

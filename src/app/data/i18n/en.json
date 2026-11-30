@@ -1,6 +1,6 @@
 {
   "meta": {
-    "pageTitle": "Ricardo Baena da Costa — Computer Engineering & Portfolio",
+    "pageTitle": "Ricardo Baena da Costa | Portfolio",
     "description": "Portfolio and Curriculum Vitae of Ricardo Baena da Costa — Computer Engineering student (PUCPR / UTT) experienced in software development, RPA automation, data pipelines, and embedded systems.",
     "langName": "English"
   },
@@ -252,7 +252,8 @@
   "footer": {
     "roleSummary": "Computer Engineering • Software, Automation & Data",
     "backToTop": "Back to top",
-    "builtWith": "Built with Angular • Hosted on GitHub Pages"
+    "builtWith": "Built with Angular • Hosted on GitHub Pages",
+    "easterEggLabel": "Open Career Journey mini-game"
   },
   "pdfModal": {
     "title": "PDF Resume not added yet",
@@ -260,5 +261,64 @@
     "expectedPathLabel": "Expected path in repository:",
     "printFallback": "Print / Save page as PDF",
     "close": "Close"
+  },
+  "game": {
+    "title": "Career Journey",
+    "subtitle": "Collect each resume milestone in chronological order",
+    "startPrompt": "Use Arrow keys, WASD, or swipe to start",
+    "controlsHint": "Arrows / WASD on desktop • Swipe or buttons on mobile",
+    "nextLabel": "Next milestone",
+    "collectedLabel": "Milestone unlocked",
+    "initialStageLabel": "Journey Start",
+    "progressLabel": "Milestones",
+    "gameOverTitle": "Oops! You crossed your own path",
+    "gameOverHint": "Walls wrap around freely, just watch out for your own tail.",
+    "restart": "Restart",
+    "victoryTitle": "You won!",
+    "victorySubtitle": "... but the journey continues",
+    "playAgain": "Play again",
+    "close": "Close",
+    "milestones": [
+      {
+        "id": "senai-2020",
+        "year": "2020",
+        "title": "SENAI — Systems Development Degree",
+        "subtitle": "Bilingual technical education",
+        "stageLabel": "Tech Graduate",
+        "icon": "code"
+      },
+      {
+        "id": "pucpr-2021",
+        "year": "2021",
+        "title": "PUCPR — Computer Engineering",
+        "subtitle": "Bachelor's degree begins",
+        "stageLabel": "Engineering Student",
+        "icon": "cap"
+      },
+      {
+        "id": "mps-2022",
+        "year": "2022–2024",
+        "title": "MPS Informática — Software Dev Intern",
+        "subtitle": ".NET, Python, APIs & Embedded",
+        "stageLabel": "Junior Developer",
+        "icon": "briefcase"
+      },
+      {
+        "id": "britania-2024",
+        "year": "2024–2025",
+        "title": "Britânia / Philco — Automation & Data",
+        "subtitle": "RPA, ETL Pipelines, Airflow & SQL",
+        "stageLabel": "Automation & Data",
+        "icon": "database"
+      },
+      {
+        "id": "utt-2025",
+        "year": "2025",
+        "title": "UTT (France) — Exchange Program",
+        "subtitle": "Computer Science & Info Systems",
+        "stageLabel": "Global Engineer",
+        "icon": "globe"
+      }
+    ]
   }
 }
