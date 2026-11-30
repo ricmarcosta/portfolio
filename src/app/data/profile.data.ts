@@ -14,8 +14,7 @@ export const PROFILE_METADATA: ProfileMetadata = {
   social: {
     linkedin: 'https://www.linkedin.com/in/RicardoABCosta',
     instagram: 'https://www.instagram.com/ricardo_baena_1',
-    // Opcional: adicione a URL do seu perfil do GitHub quando desejar exibi-lo
-    github: '',
+    github: 'https://github.com/ricmarcosta',
   },
   cvPdfPaths: {
     pt: 'assets/cv/cv-pt.pdf',
